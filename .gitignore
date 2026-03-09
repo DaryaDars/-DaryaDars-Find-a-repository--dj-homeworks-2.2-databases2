@@ -1,0 +1,15 @@
+# Виртуальное окружение
+orm_migrations/venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# База данных
+*.sqlite3
+*.db
+
+# IDE
+.idea/
+.vscode/
+
